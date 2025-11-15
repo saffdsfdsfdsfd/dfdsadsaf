@@ -1,0 +1,44 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.exampl.untitled2.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "untitled2.refmap.json",
+  "mixins": [
+    "AccessorSimpleContainer",
+    "DamageCalculationBlockerMixin",
+    "EntityDeathOverrideMixin",
+    "EntityExistenceGuardMixin",
+    "EntityInvulnerableMixin",
+    "EntityNoRemoveMixin",
+    "EntityRenderStateMixin",
+    "EntityUnselectableMixin",
+    "ExtremeAttackEnhanceMixin",
+    "ForceClearInventoryMixin",
+    "GodSwordAttackExecutorMixin",
+    "ItemStackNBTProtectionMixin",
+    "LivingEntityAttackRootMixin",
+    "LivingEntityDamageHookMixin",
+    "LivingEntityDeathOverrideRootMixin",
+    "LivingEntityDeathStateMixin",
+    "LivingEntityFinalKillMixin",
+    "LivingEntityInvulnerableMixin",
+    "LivingEntityNoDeathMixin",
+    "LivingEntityNoStatusChangeMixin",
+    "PlayerAttackTriggerMixin",
+    "PlayerDeathStateSyncMixin",
+    "PlayerInvulnerableMixin",
+    "PlayerNoDisarmMixin",
+    "ReflectionGuardMixin",
+    "WorldEntityManagementMixin"
+  ],
+  "priority": 2147483647,
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/example/opweapon/issues"
+showAsResourcePack=false
+
+[[mods]]
+modId="untitled2"
+version="1.0.0"
+displayName="OP Weapon Mod"
+authors="Your Name"
+description='''
+A mod that adds an extremely overpowered weapon to Minecraft.
+When held, the player becomes invulnerable, cannot be selected, and has anti-disarmament protection.
+Right-clicking clears all entities in a 100x100x100 area.
+'''
+
+[[dependencies.untitled2]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.untitled2]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+[[transformers]]
+transformerClass = "org.exampl.untitled2.ASM.GodSwordCoreTransformer"
